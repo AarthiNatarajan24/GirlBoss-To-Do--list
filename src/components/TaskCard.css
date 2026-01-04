@@ -1,0 +1,55 @@
+.task-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff0f5;
+  padding: 10px 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(255, 182, 193, 0.3);
+  cursor: pointer;
+}
+
+.task-card.completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.task-card button {
+  background: #ff66b2;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+.task-card {
+  background: #fff0f6;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 16px rgba(255, 182, 193, 0.25);
+  cursor: pointer;
+}
+
+.task-text {
+  font-size: 15px;
+  color: #ff4d88;
+}
+
+.task-card.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ff2f6e;
+  font-size: 16px;
+  cursor: pointer;
+}
