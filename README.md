@@ -1,3 +1,16 @@
+# 🌸 GirlBoss To-Do 🌸
+
+A cute, pastel-themed to-do list app designed for girls who want to stay organized while adding a touch of fun and motivation to their day!  
+## ✨ Features
+
+- **Add tasks** with a fun girly vibe  
+- **Daily affirmations** to keep you motivated 💖  
+- **Filter tasks**: All / Done / Pending 🌷  
+- **Undo completed tasks**  
+- **Soft animations** for adding, completing, and removing tasks (thanks to `framer-motion`)  
+- **Task persistence** using `localStorage`  
+- **Task counter**: Shows 💖 Done / Pending tasks  
+- **Portfolio-ready UI**: Pastel colors, cute fonts, responsive design  
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
